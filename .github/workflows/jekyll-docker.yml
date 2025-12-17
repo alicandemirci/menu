@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ev Yapımı Tatlılar</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#fffaf6;
+  color:#2b2b2b;
+}
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:16px;
+}
+header{
+  text-align:center;
+  margin-bottom:20px;
+}
+header h1{
+  margin:0;
+  font-size:28px;
+}
+header p{
+  margin:6px 0;
+  color:#666;
+}
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:16px;
+}
+.card{
+  border:1px solid #eee;
+  border-radius:16px;
+  overflow:hidden;
+  background:#fff;
+}
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+.card .info{
+  padding:14px;
+}
+.card h3{
+  margin:0 0 6px 0;
+  font-size:18px;
+}
+.card p{
+  margin:0 0 10px 0;
+  font-size:14px;
+  color:#666;
+}
+.price{
+  font-weight:bold;
+  font-size:18px;
+  color:#b45309;
+}
+footer{
+  text-align:center;
+  font-size:13px;
+  color:#777;
+  margin:30px 0 10px 0;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <h1>🍰 Ev Yapımı Tatlılar</h1>
+  <p>Sipariş & Bilgi: 05xx xxx xx xx</p>
+  <p>Katkısız – Günlük – Ev Yapımı</p>
+</header>
+
+<section class="products">
+
+  <!-- ÜRÜN 1 -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1608198093002-dee4f7a6f41b" alt="Sarma">
+    <div class="info">
+      <h3>Ev Yapımı Yaprak Sarma</h3>
+      <p>Zeytinyağlı, bol iç harçlı</p>
+      <div class="price">350₺ / kg</div>
+    </div>
+  </div>
+
+  <!-- ÜRÜN 2 -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1612198790700-0ff8cfa8f1f8" alt="Kurabiye">
+    <div class="info">
+      <h3>Anne Kurabiyesi</h3>
+      <p>Ağızda dağılan, tereyağlı</p>
+      <div class="price">200₺ / kg</div>
+    </div>
+  </div>
+
+  <!-- ÜRÜN 3 -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1606312619064-1e62b2d8a0b6" alt="Tatlı">
+    <div class="info">
+      <h3>Cevizli Tatlı</h3>
+      <p>Şerbeti dengeli, ev yapımı</p>
+      <div class="price">250₺ / tepsi</div>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  Instagram: @evyapimitatlilar <br>
+  Siparişler 1 gün önceden alınır
+</footer>
+
+</div>
+</body>
+</html>
